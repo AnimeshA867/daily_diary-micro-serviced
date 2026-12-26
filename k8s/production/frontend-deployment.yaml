@@ -28,7 +28,7 @@ spec:
     spec:
       containers:
         - name: frontend-service
-          image: animesh867/frontend-service:latest
+          image: ghcr.io/animesha867/frontend-service:latest # {"$imagepolicy": "flux-system:frontend-service"}
           imagePullPolicy: Always
           ports:
             - containerPort: 3000

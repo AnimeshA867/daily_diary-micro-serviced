@@ -27,7 +27,7 @@ spec:
     spec:
       containers:
         - name: diary-service
-          image: animesh867/diary-service:latest
+          image: ghcr.io/animesha867/diary-service:latest # {"$imagepolicy": "flux-system:diary-service"}
           imagePullPolicy: Always
           ports:
             - containerPort: 5002

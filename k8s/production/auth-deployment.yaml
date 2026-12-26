@@ -27,7 +27,7 @@ spec:
     spec:
       containers:
         - name: auth-service
-          image: animesh867/auth-service:latest
+          image: ghcr.io/animesha867/auth-service:latest # {"$imagepolicy": "flux-system:auth-service"}
           imagePullPolicy: Always
           ports:
             - containerPort: 5001

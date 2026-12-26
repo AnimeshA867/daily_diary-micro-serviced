@@ -1,0 +1,35 @@
+apiVersion: image.toolkit.fluxcd.io/v1
+kind: ImageRepository
+metadata:
+  name: auth-service
+  namespace: flux-system
+spec:
+  image: ghcr.io/animesha867/auth-service
+  interval: 1m0s
+---
+apiVersion: image.toolkit.fluxcd.io/v1
+kind: ImageRepository
+metadata:
+  name: diary-service
+  namespace: flux-system
+spec:
+  image: ghcr.io/animesha867/diary-service
+  interval: 1m0s
+---
+apiVersion: image.toolkit.fluxcd.io/v1
+kind: ImageRepository
+metadata:
+  name: frontend-service
+  namespace: flux-system
+spec:
+  image: ghcr.io/animesha867/frontend-service
+  interval: 1m0s
+---
+apiVersion: image.toolkit.fluxcd.io/v1
+kind: ImageRepository
+metadata:
+  name: streak-service
+  namespace: flux-system
+spec:
+  image: ghcr.io/animesha867/streak-service
+  interval: 1m0s

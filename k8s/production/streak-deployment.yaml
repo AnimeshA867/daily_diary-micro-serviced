@@ -16,7 +16,7 @@ spec:
     spec:
       containers:
         - name: streak-service
-          image: animesh867/streak-service:latest
+          image: ghcr.io/animesha867/streak-service:latest # {"$imagepolicy": "flux-system:streak-service"}
           imagePullPolicy: Always
           ports:
             - containerPort: 5003
